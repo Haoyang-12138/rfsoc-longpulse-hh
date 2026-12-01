@@ -22,7 +22,7 @@ Every ZIP contains a precompiled FPGA `.bit` file and its matching hardware desc
 | --- | --- | --- | --- |
 | `1dac100.zip` | `qick_4x2_arb100.bit` | `qick_4x2_arb100.hwh` | `qick_lib_arb100.zip` |
 | `feedback.zip` | `qick_4x2_arb80_dac2_adc1_pa01.bit` | `qick_4x2_arb80_dac2_adc1_pa01.hwh` | `qick_lib_pa01.zip` |
-| `2dac+2adc_timetagger.zip` | `2dac2adc.bit` | `qick_4x2_tt2.hwh` | — |
+| `2dac+2adc_timetagger.zip` | `2dac2adc.bit` | `qick_4x2_tt2.hwh` | qick_tt2_lib.zip|
 | `2dac80.zip` | `qick_2dac80_b58.bit` | `qick_2dac80_b58.hwh` | `qick_r56_clockfix.zip` |
 | `2dac1adc.zip` | `qick_4x2_arb80_dac2_adc1.bit` | `qick_4x2_arb80_dac2_adc1.hwh` | `qick_lib_dac2adc1.zip`, `RFSoC_2DAC1ADC_example.ipynb` |
 
